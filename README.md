@@ -1,0 +1,2 @@
+# Nanotechnology-Applications-in-Medicine-Energy-and-Materials
+Today, nanotechnology applications are rapidly expanding across medicine, energy, electronics, materials science, environmental research, biotechnology, and industrial manufacturing. From targeted drug delivery systems to high-performance batteries and lightweight smart materials, nanotechnology is helping researchers and industries develop
